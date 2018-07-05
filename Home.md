@@ -9,4 +9,7 @@ Some ideas that might use MUSE:
 
 Initial structure will use Quintus HTML5 front end, web sockets, and an asp.net core backend.
 I plan to isolate the backend libraries and make things very testable.
+[GameStructure]
 Might eventually migrate front end to Godot engine, which sounds like a very promising alternative to Unity.
+Another front end idea: [Phaser](https://phaser.io/)
+[Duality](https://duality.adamslair.net/) seems to have some similar ideas.
