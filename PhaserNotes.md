@@ -1,7 +1,23 @@
 * New Game
   * create - TileMap
 * New Scene
-  * New static base layer - use data
+  * New static base layer - use data - groundLayer
   * New dynamic layer
+
+https://itnext.io/modular-game-worlds-in-phaser-3-tilemaps-3-procedural-dungeon-3bc19b841cd
+
+    // Creating a blank tilemap with dimensions matching the dungeon
+    const map = this.make.tilemap({
+      tileWidth: 48,
+      tileHeight: 48,
+      width: this.dungeon.width,
+      height: this.dungeon.height
+    });
+    const tileset = map.addTilesetImage("tiles", null, 48, 48, 1, 2); // 1px margin, 2px spacing
+    this.groundLayer = map.createBlankDynamicLayer("Ground", tileset); // Wall & floor
+    this.stuffLayer = map.createBlankDynamicLayer("Stuff", tileset); // Chest, stairs, etc.
+
 * Add Shape
-  * Add to dynamic layer
+  * Add to dynamic layer - items, actors, player
+* User events
+  * this.input.keyboard.on('keydown_A', function (event) {
