@@ -16,3 +16,5 @@ Might eventually migrate front end to Godot engine, which sounds like a very pro
 Another front end idea: [Phaser](https://phaser.io/) [[Phaser conversion notes|PhaserNotes]]
 
 [Duality](https://duality.adamslair.net/) seems to have some similar ideas.
+
+[[Random notes and info about game programming|GameProgramming]]
