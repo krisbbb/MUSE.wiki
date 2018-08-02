@@ -3,3 +3,5 @@
     * https://github.com/tlhunter/mobile-game-skeleton
 
 * Another example: https://github.com/Tach-Yon/Tap-Tap-Adventure
+
+* Old school but still being developed: https://github.com/arianne/stendhal
