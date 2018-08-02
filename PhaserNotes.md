@@ -2,9 +2,7 @@
   * create - TileMap
 * New Scene
   * New static base layer - use data - groundLayer
-  * New dynamic layer
-
-https://itnext.io/modular-game-worlds-in-phaser-3-tilemaps-3-procedural-dungeon-3bc19b841cd
+  * New dynamic layer from ...phaser-3-tilemaps-3...
 
     // Creating a blank tilemap with dimensions matching the dungeon
     const map = this.make.tilemap({
@@ -21,3 +19,12 @@ https://itnext.io/modular-game-worlds-in-phaser-3-tilemaps-3-procedural-dungeon-
   * Add to dynamic layer - items, actors, player
 * User events
   * this.input.keyboard.on('keydown_A', function (event) {
+
+
+* Phaser examples:
+  * https://gamedevacademy.org/phaser-rpg-tutorial/
+  * https://itnext.io/modular-game-worlds-in-phaser-3-tilemaps-3-procedural-dungeon-3bc19b841cd
+  * https://phaser.io/tutorials/how-to-use-phaser-with-typescript
+  * https://phaser.io/news/2018/03/five-nations
+  * https://github.com/mbasso/spaceSurvival
+  * https://github.com/tlmader/theodoric
