@@ -12,6 +12,8 @@ I plan to isolate the backend libraries and make things very testable.
 
 [[Some ideas on game structure.|GameStructure]]
 
+An initial client will be implemented in [[MuseWeb]].
+
 Might eventually migrate front end to Godot engine, which sounds like a very promising alternative to Unity.
 Another front end idea: [Phaser](https://phaser.io/) [[Phaser conversion notes|PhaserNotes]]
 
