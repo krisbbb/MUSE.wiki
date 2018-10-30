@@ -6,6 +6,9 @@ A Web client for MUSE games.
   * wwwroot
     * <Game Name>
       * Assets
+        * Maps
+        * Creature/Character descriptions
+        * Scripts?
       * Rules?
       * Display
         * Config file
