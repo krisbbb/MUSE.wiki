@@ -4,7 +4,7 @@ A Web client for MUSE games.
 * Configuration file and game assets.
 * Directory structure of a MuseWeb game:
   * wwwroot
-    * <Game Name>
+    * Game Name
       * Assets
         * Maps
         * Creature/Character descriptions
