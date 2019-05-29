@@ -22,6 +22,7 @@
 
 
 * Phaser examples:
+  * https://www.mikewesthad.com/blog.html
   * https://gamedevacademy.org/phaser-rpg-tutorial/
   * https://itnext.io/modular-game-worlds-in-phaser-3-tilemaps-3-procedural-dungeon-3bc19b841cd
   * https://phaser.io/tutorials/how-to-use-phaser-with-typescript
