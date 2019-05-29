@@ -23,6 +23,8 @@
 
 * Phaser examples:
   * https://www.mikewesthad.com/blog.html
+  * https://gamedevacademy.org/create-a-basic-multiplayer-game-in-phaser-3-with-socket-io-part-1/
+  * https://medium.freecodecamp.org/how-to-build-a-simple-game-in-the-browser-with-phaser-3-and-typescript-bdc94719135
   * https://gamedevacademy.org/phaser-rpg-tutorial/
   * https://itnext.io/modular-game-worlds-in-phaser-3-tilemaps-3-procedural-dungeon-3bc19b841cd
   * https://phaser.io/tutorials/how-to-use-phaser-with-typescript
